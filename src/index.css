@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-deepsea-900 text-gray-50 font-sf antialiased min-h-screen selection:bg-accent-blue selection:text-white;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-deepsea-800/60 backdrop-blur-xl border border-deepsea-700/50 shadow-2xl;
+  }
+  
+  .glass-card {
+    @apply bg-deepsea-800/40 backdrop-blur-md border border-deepsea-700/40 hover:border-deepsea-600/60 transition-colors shadow-lg hover:shadow-xl rounded-xl;
+  }
+  
+  .btn-primary {
+    @apply px-4 py-2 bg-accent-blue text-white rounded-lg font-medium shadow-lg shadow-accent-blue/20 hover:bg-blue-600 active:bg-blue-700 hover:shadow-accent-blue/30 transition-all focus:outline-none focus:ring-2 focus:ring-accent-blue/50 focus:ring-offset-2 focus:ring-offset-deepsea-900;
+  }
+  
+  .btn-secondary {
+    @apply px-4 py-2 bg-deepsea-700 text-white rounded-lg font-medium shadow-md hover:bg-deepsea-600 active:bg-deepsea-500 transition-all border border-deepsea-600/50 hover:border-deepsea-500/50 focus:outline-none focus:ring-2 focus:ring-deepsea-500/50 focus:ring-offset-2 focus:ring-offset-deepsea-900;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 bg-red-500/10 text-red-400 hover:bg-red-500 hover:text-white rounded-lg font-medium shadow-md transition-all border border-red-500/20 hover:border-red-500/50 focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-offset-2 focus:ring-offset-deepsea-900;
+  }
+
+  .input-field {
+    @apply w-full bg-deepsea-900/50 border border-deepsea-700 rounded-lg px-4 py-2 mt-1 text-white placeholder:text-gray-500 focus:outline-none focus:border-accent-blue focus:ring-1 focus:ring-accent-blue transition-colors;
+  }
+  
+  .label-text {
+    @apply block text-sm font-medium text-gray-300;
+  }
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #04111E; 
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #1D3654; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #28466C; 
+}
